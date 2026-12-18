@@ -32,30 +32,38 @@ public class Grocery_ManageDeliveryPage {
 	
 	
 	// Delivery Boy Creation Methods
-	public void clickdeliverynewbutton() {
+	public Grocery_ManageDeliveryPage clickdeliverynewbutton() {
 		deliverynewbutton.click();
+		return this;
 	}
-	public void enterdeliveryboynamefield(String deliveryboyname) {
+	public Grocery_ManageDeliveryPage enterdeliveryboynamefield(String deliveryboyname) {
 		deliveryname.sendKeys(deliveryboyname);
+		return this;
 	}
-	public void enterdeliveryboyemailfield(String deliveryboyemail) {
+	public Grocery_ManageDeliveryPage enterdeliveryboyemailfield(String deliveryboyemail) {
 		deliveryemail.sendKeys(deliveryboyemail);
+		return this;
 	}
-	public void enterdeliveryboyphonefield(String deliveryboyphone) {
+	public Grocery_ManageDeliveryPage enterdeliveryboyphonefield(String deliveryboyphone) {
 		deliveryphone.sendKeys(deliveryboyphone);
+		return this;
 	}
-	public void enterdeliveryboyaddressfield(String deliveryboyaddress) {
+	public Grocery_ManageDeliveryPage enterdeliveryboyaddressfield(String deliveryboyaddress) {
 		deliveryaddress.sendKeys(deliveryboyaddress);
+		return this;
 	}
-	public void enterdeliveryboyusernamefield(String deliveryboyusername) {
+	public Grocery_ManageDeliveryPage enterdeliveryboyusernamefield(String deliveryboyusername) {
 		deliveryusername.sendKeys(deliveryboyusername);
+		return this;
 	}
-	public void enterdeliveryboypasswordfield(String deliveryboypassword) {
+	public Grocery_ManageDeliveryPage enterdeliveryboypasswordfield(String deliveryboypassword) {
 		deliverypassword.sendKeys(deliveryboypassword);
+		return this;
 	}
-	public void clickdeliveryboysavebutton() {
+	public Grocery_ManageDeliveryPage clickdeliveryboysavebutton() {
 		JavascriptExecutor js = (JavascriptExecutor) driver;
 	    js.executeScript("arguments[0].click();", deliverysavebutton);
+	    return this;
 		//deliverysavebutton.click();
 	}
 	// Success Message - Retrieves confirmation after saving
@@ -63,21 +71,26 @@ public class Grocery_ManageDeliveryPage {
 		return deliverysuccessmessage.getText();
 	}
 	// Delivery Boy Search Methods
-	public void clickdeliverysearch() {
+	public Grocery_ManageDeliveryPage clickdeliverysearch() {
 		deliverysearch.click();
+		return this;
 	}
-	public void enterdeliverysearchnamefield(String searchname) {
+	public Grocery_ManageDeliveryPage enterdeliverysearchnamefield(String searchname) {
 		deliverysearchname.sendKeys(searchname);
+		return this;
 		
 	}
-	public void enterdeliverysearchemailfield(String searchemail) {
+	public Grocery_ManageDeliveryPage enterdeliverysearchemailfield(String searchemail) {
 		deliverysearchemail.sendKeys(searchemail);
+		return this;
 	}
-	public void enterdeliverysearchphonefield(String searchphone) {
+	public Grocery_ManageDeliveryPage enterdeliverysearchphonefield(String searchphone) {
 		deliverysearchphone.sendKeys(searchphone);
+		return this;
 	}
-	public void clickdeliverysearchbutton() {
+	public Grocery_ManageDeliveryPage clickdeliverysearchbutton() {
 		deliverysearchbutton.click();
+		return this;
 	}
 	public String getdeliverysearchusernamefromtable() {
 		return searchusernamecolumn.getText();

@@ -30,37 +30,46 @@ public class Grocery_AdminPage {
 	@FindBy(xpath="//div[@class='alert alert-success alert-dismissible']")WebElement successmessage;
 	
 	// Admin Creation Methods
-	public void clicknewButton() {
+	public Grocery_AdminPage clicknewButton() {
 		newButton.click();
+		return this;
 	}
-	public void enterusernamefield(String adminusername) {
+	public Grocery_AdminPage enterusernamefield(String adminusername) {
 		username.sendKeys(adminusername);
+		return this;
 	}
-	public void enterpasswordfield(String adminpassword) {
+	public Grocery_AdminPage enterpasswordfield(String adminpassword) {
 		password.sendKeys(adminpassword);
+		return this;
 	}
-	public void selectusertype() {
+	public Grocery_AdminPage selectusertype() {
 		page.selectByvisibletext(usertype,"Admin");
+		return this;
 		//Select s=new Select(usertype);
 		//s.selectByVisibleText("Admin");
 	}
-	public void clicksavebutton() {
+	public Grocery_AdminPage clicksavebutton() {
 		savebutton.click();
+		return this;
 	}
 	  // Admin Search Methods
-	public void clicksearch() {
+	public Grocery_AdminPage clicksearch() {
 		search.click();
+		return this;
 	}
-	public void entersearchusernamefield(String searchadminusername) {
+	public Grocery_AdminPage entersearchusernamefield(String searchadminusername) {
 		searchusername.sendKeys(searchadminusername);
+		return this;
 	}
-	public void selectsearchusertype() {
+	public Grocery_AdminPage selectsearchusertype() {
 		page.selectByvisibletext(searchusertype, "Admin");
+		return this;
 		//Select s=new Select(searchusertype);
 		//s.selectByVisibleText("Admin");
 	}
-	public void clicksearchbutton() {
+	public Grocery_AdminPage clicksearchbutton() {
 		searchbutton.click();
+		return this;
 	}
 	public String getusernamefromtable() {
 		return usernamecolumn.getText();

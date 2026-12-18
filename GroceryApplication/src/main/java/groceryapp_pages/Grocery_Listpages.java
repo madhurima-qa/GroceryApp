@@ -23,29 +23,37 @@ public class Grocery_Listpages {
 	@FindBy(xpath="//table//tbody/tr/td[contains(text(),'Special Weekend Offers')]")WebElement pagetitlefromtable;
 	
 	
-	public void clicknewpage() {
+	public Grocery_Listpages clicknewpage() {
 		addnewpage.click();
+		return this;
 	}
-	public void enterpagetitlefield(String title) {
+	public Grocery_Listpages enterpagetitlefield(String title) {
 		pagetitle.sendKeys(title);
+		return this;
 	}
-	public void enterdescriptionfield(String desc) {
+	public Grocery_Listpages enterdescriptionfield(String desc) {
 		description.sendKeys(desc);
+		return this;
 	}
-	public void enterpagenamefield(String pagename) {
+	public Grocery_Listpages enterpagenamefield(String pagename) {
 		page.sendKeys(pagename);
+		return this;
 	}
-	public void clicksavebutton() {
+	public Grocery_Listpages clicksavebutton() {
 		pagesavebutton.click();
+		return this;
 	}
-	public void clicksearch() {
+	public Grocery_Listpages clicksearch() {
 		listpagesearch.click();
+		return this;
 	}
-	public void entersearchpagetitlefield(String title) {
+	public Grocery_Listpages entersearchpagetitlefield(String title) {
 		searchpagetitle.sendKeys(title);
+		return this;
 	}
-	public void clicksearchbutton() {
+	public Grocery_Listpages clicksearchbutton() {
 		searchbutton.click();
+		return this;
 	}
 	public String  gettitlefromtable() {
 	 return pagetitlefromtable.getText();
